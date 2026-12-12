@@ -1,0 +1,4 @@
+Lato by Lukasz Dziedzic (tyPoland). Font files unmodified, packed as WOFF.
+
+Copyright (c) 2010-2011 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name "Lato". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL).
+http://scripts.sil.org/OFL

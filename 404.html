@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seite nicht gefunden – Marti Productions</title>
+<meta name="description" content="Marti Productions ist spezialisiert auf Konzeptentwicklung und Consulting im Bereich Öffentlichkeitsarbeit und Social Media.">
+<link rel="icon" href="/images/favicon.png">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+	<a class="logo" href="/"><img src="/images/logo.png" width="720" height="384" alt="Marti Productions"></a>
+	<button class="menu-btn" aria-expanded="false" aria-controls="nav">Menü<span></span></button>
+	<nav class="nav" id="nav"><a href='/#oeffentlichkeitsarbeit'>Öffentlichkeitsarbeit</a><a href='/#marketing'>Marketing &amp; Infotainment</a><a href='/#strategie'>Strategie</a><a class="btn" href="/kontakt">Kontakt</a></nav>
+</div></header>
+<main>
+<section class='page'><div class='wrap'><div class='legal'><h1>Diese Seite existiert nicht</h1><p><a href='/'>Zur Startseite</a></p></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+	<a href="/kontakt">Kontakt</a>
+	<a href="https://www.linkedin.com/in/sibylle-marti-a722a8179/" target="_blank" rel="noopener">LinkedIn</a>
+	<a href="/impressum">Impressum &amp; Datenschutzerklärung</a>
+	<span class="cpy">© Marti Productions</span>
+</div></footer>
+<script>
+(function () {
+	var b = document.querySelector('.menu-btn'), n = document.getElementById('nav');
+	function set(open) { n.classList.toggle('open', open); b.setAttribute('aria-expanded', open); }
+	b.addEventListener('click', function () { set(!n.classList.contains('open')); });
+	n.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
+})();
+</script>
+</body>
+</html>
